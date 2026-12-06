@@ -1,22 +1,17 @@
-<svg width="850" height="80" viewBox="0 0 850 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="54" viewBox="0 0 850 54" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#050507"/>
-      <stop offset="50%" stop-color="#14092a"/>
-      <stop offset="100%" stop-color="#050507"/>
-    </linearGradient>
     <linearGradient id="fScan" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
       <stop offset="50%" stop-color="#a855f7" stop-opacity="1"/>
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="850" height="80" rx="12" fill="url(#fBg)"/>
-  <rect x="0.5" y="0.5" width="849" height="79" rx="11.5" stroke="#27272a" stroke-opacity="0.8"/>
-  <rect x="-220" y="1" width="220" height="2.5" rx="1.25" fill="url(#fScan)">
-    <animate attributeName="x" from="-220" to="850" dur="3.5s" repeatCount="indefinite"/>
+  <rect width="850" height="54" rx="12" fill="#000000"/>
+  <rect x="0.5" y="0.5" width="849" height="53" rx="11.5" stroke="#18181b"/>
+  <rect x="-200" y="0.5" width="200" height="2" rx="1" fill="url(#fScan)">
+    <animate attributeName="x" from="-200" to="850" dur="3.2s" repeatCount="indefinite"/>
   </rect>
-  <text x="425" y="46" text-anchor="middle" fill="#a1a1aa" font-family="'JetBrains Mono', Consolas, monospace" font-size="12.5" letter-spacing="2">
-    waperscik  //  dark mode  •  js • html5 • python
+  <text x="425" y="31" text-anchor="middle" fill="#71717a" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2">
+    waperscik  •  js • html5 • python
   </text>
 </svg>
